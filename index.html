@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>טופס לכרטיס ביקור דיגיטלי</title>
+<meta name="claude:search" content="טופס בעברית לבעלי עסקים שרוצים כרטיס ביקור דיגיטלי: שאלות על העסק, המסר, האתר, הכתובת והשעות, הרשתות, ההמלצות והתמונות. A Hebrew client intake form (questionnaire, creative brief) in warm cream and forest green with serif titles. A sketch of the card fills up beside the form as people type, every question can be skipped, and one button copies the whole form with the answers so it can be pasted into WhatsApp.">
+<meta name="description" content="כמה שאלות קצרות, שיעזרו לנו לבנות לכם כרטיס ביקור מושלם שתוכלו לשלוח לכל לקוח.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="בואו נבנה לעסק שלכם כרטיס ביקור דיגיטלי">
+<meta property="og:description" content="כמה שאלות קצרות, שיעזרו לנו לבנות לכם כרטיס ביקור מושלם שתוכלו לשלוח לכל לקוח.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@400;500;700&display=swap">
+<style>
+/* Tokens from Flowly_design_V2.md. --edge and --note are darker than its --border and --muted, so fields and small text stay easy to see. */
+:root{--cream:#f5f0e6;--cream-soft:#faf6ec;--paper:#fbf8f1;--ink:#16211b;--ink-soft:#2c3a32;--note:#5a6860;--forest:#1f4a35;--forest-deep:#143024;--forest-light:#2d6b4e;--mustard:#d4942b;--mustard-soft:#e8b657;--clay:#a63b1f;--border:#d9d1bf;--border-soft:#e8e0cd;--edge:#8b9184;--green-bg:#dcece0;--sh-md:0 8px 24px rgba(20,48,36,.08);--sh-lg:0 20px 50px rgba(20,48,36,.15);--sh-cta:0 8px 24px rgba(20,48,36,.25);--serif:"Frank Ruhl Libre",David,serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color-scheme:light;color:var(--ink);font:400 17px/1.6 Heebo,Arial,sans-serif;background:var(--cream) url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .27 0 0 0 0 .18 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");overflow-x:clip}
+h1,h2,h3,p,ul,ol,fieldset,legend{margin:0;padding:0;border:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.01em;line-height:1.15;text-wrap:balance}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+em{position:relative;isolation:isolate;font-style:italic;color:var(--forest)}
+em::after{content:"";position:absolute;inset:auto -3px 4px;height:9px;border-radius:3px;background:var(--mustard);opacity:.35;z-index:-1}
+:focus-visible{outline:3px solid var(--forest-light);outline-offset:2px}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 28px;border:0;border-radius:99px;font-weight:500;transition:background .2s,transform .2s,box-shadow .2s}
+.pill:active{transform:translateY(1px)}
+@media(hover:hover){.pill:hover{transform:translateY(-2px)}}
+.vh{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="v" viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+</svg>
+
+<style>
+.page{width:min(100%,1120px);margin-inline:auto;padding:0 20px 120px}
+.brand{display:flex;align-items:center;gap:10px;padding-block:20px;font-family:var(--serif);font-weight:700;font-size:19px}
+.mark{position:relative;width:28px;height:28px;border-radius:50%;background:var(--forest)}
+.mark::after{content:"";position:absolute;inset:6px;border:2px solid var(--mustard);border-radius:50%;border-top-color:transparent;border-left-color:transparent}
+.hero{padding-block:22px 34px}
+.hero h1{font-size:clamp(42px,11.5vw,68px);line-height:1.04;letter-spacing:-.025em}
+.hero>p:not(.skip){margin-top:18px;max-width:29em;text-wrap:pretty;font-size:19px;line-height:1.55;color:var(--ink-soft)}
+.skip{margin-top:24px;padding:20px 24px;border:1px solid var(--border);border-radius:20px;background:var(--paper);font-weight:500;line-height:1.6;text-wrap:pretty}
+.skip em::after{bottom:2px;height:7px}
+@media(min-width:980px){
+.page{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:0 56px;align-items:start;padding-bottom:80px}
+.brand,.final{grid-column:1/-1}
+}
+</style>
+
+<form class="page" id="form" novalidate autocomplete="on">
+<div class="brand"><span class="mark" aria-hidden="true"></span>אוטומציה בקלות</div>
+
+<div class="side1">
+<header class="hero">
+  <h1>בואו נבנה לעסק שלכם <em>כרטיס ביקור.</em></h1>
+  <p>כמה שאלות קצרות, שיעזרו לנו לבנות לכם כרטיס ביקור מושלם שתוכלו לשלוח לכל לקוח.</p>
+  <p class="skip"><em>אפשר לדלג</em> על כל סעיף שאתם לא צריכים שיופיע בכרטיס.</p>
+</header>
+
+<style>
+.ch{position:relative;margin-bottom:22px;padding:30px 22px 32px;border:1px solid var(--border-soft);border-radius:20px;background:var(--paper)}
+.ch header{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:16px}
+.ch header::before{content:attr(data-n);grid-row:span 2;font:900 50px/.86 var(--serif);color:#cbc1aa}
+.ch h2{align-self:center;font-size:clamp(27px,7vw,36px);color:var(--forest-deep);overflow-wrap:anywhere}
+.ch header:not(:has(p)) h2{grid-row:span 2}
+.ch header p{margin-top:6px;color:var(--note);font-size:16px}
+.f{margin-top:26px}
+.f>label,.f>legend{display:block;margin-bottom:8px;font-weight:500;font-size:18px;line-height:1.4}
+.f small{display:block;margin:-4px 0 10px;color:var(--note);font-size:15px;line-height:1.5}
+input:not([type=radio],[type=checkbox]),textarea{display:block;width:100%;min-height:54px;padding:13px 16px;border:1px solid var(--edge);border-radius:12px;background:#fff;text-align:right;transition:border-color .2s,box-shadow .2s}
+textarea{min-height:104px;max-height:340px;resize:vertical;line-height:1.55;field-sizing:content}
+::placeholder{color:#7b857d;opacity:1}
+input:focus,textarea:focus{outline:0;border-color:var(--forest);box-shadow:0 0 0 3px rgba(45,107,78,.28)}
+.two{display:grid;gap:0 12px}
+.stack{display:grid;gap:10px}
+.same{margin-top:8px;padding:9px 16px;border:1px dashed var(--forest-light);border-radius:99px;background:none;color:var(--forest);font-size:15px;font-weight:500;transition:background .2s}
+.same:hover{background:var(--green-bg)}
+/* choices */
+.pick{display:flex;flex-wrap:wrap;gap:10px}
+.pick label{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:9px 20px;border:1px solid var(--edge);border-radius:99px;background:#fff;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.pick svg{display:none}
+.pick input,.send input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pick label:has(:checked){background:var(--forest-deep);border-color:var(--forest-deep);color:var(--cream)}
+.pick label:has(:checked) svg{display:block;color:var(--mustard-soft)}
+.pick label:has(:focus-visible),.send label:has(:focus-visible){outline:3px solid var(--forest-light);outline-offset:2px}
+@media(hover:hover){.pick label:not(:has(:checked)):hover,.send label:not(:has(:checked)):hover{border-color:var(--forest);background:var(--cream-soft)}}
+.pick+input{margin-top:12px}
+.big{min-height:168px}
+/* rows that can be added */
+.row{position:relative;display:grid;gap:8px;margin-bottom:10px}
+.row.svc{grid-template-columns:minmax(0,1fr) 124px}.row.svc input+input{padding-inline:12px}
+.row.rec{padding:14px;border:1px solid var(--border-soft);border-radius:14px;background:var(--cream-soft)}
+.more{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 4px;border:0;background:none;color:var(--forest);font-weight:500}
+.more:hover{text-decoration:underline;text-underline-offset:4px}
+/* what to send */
+.send{display:grid;gap:10px;margin-top:24px}
+.send label{position:relative;display:grid;grid-template-columns:30px minmax(0,1fr);gap:14px;align-items:start;padding:16px;border:1px solid var(--edge);border-radius:14px;background:#fff;cursor:pointer;line-height:1.45;transition:background .2s,border-color .2s}
+.send i{display:grid;place-items:center;width:28px;height:28px;border:2px solid var(--edge);border-radius:9px;color:transparent;transition:background .2s,border-color .2s}
+.send b{display:block;font-weight:500}
+.send small{color:var(--note);font-size:15px}
+.send span{align-self:center}
+.send label:has(:checked){border-color:var(--forest);background:#eef5ee}
+.send :checked~i{background:var(--forest);border-color:var(--forest);color:var(--mustard-soft)}
+.tip{margin-top:18px;padding:18px 24px;border-inline-start:3px solid var(--mustard);border-radius:8px;background:var(--cream);color:var(--ink-soft);font-size:16px}
+.ch details{margin-top:18px}
+.ch summary{color:var(--forest);font-weight:500;cursor:pointer;padding-block:8px}
+@media(min-width:620px){.ch{padding:38px 36px 40px}.two{grid-template-columns:1fr 1fr}.ch header{column-gap:24px}.ch header::before{font-size:72px}}
+</style>
+
+<section class="ch" data-t="העסק">
+  <header data-n="01"><h2>נעים להכיר</h2><p>הפרטים שפותחים את הכרטיס.</p></header>
+  <div class="f" data-q="שם העסק"><label for="name">שם העסק</label><input id="name" autocomplete="organization" enterkeyhint="next"></div>
+  <div class="f" data-q="איש קשר"><label for="who">השם והתפקיד שלכם</label><input id="who" autocomplete="name" placeholder="למשל: דנה, הבעלים" enterkeyhint="next"></div>
+  <div class="f" data-q="מה העסק עושה"><label for="what">מה העסק עושה, במשפט אחד</label><input id="what" placeholder="כמו שהייתם מספרים לשכן במעלית" enterkeyhint="next"></div>
+  <div class="two">
+    <div class="f" data-q="טלפון לשיחות"><label for="tel">טלפון לשיחות</label><input id="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="050-0000000"></div>
+    <div class="f" data-q="וואטסאפ"><label for="wa">וואטסאפ</label><input id="wa" type="tel" inputmode="tel" placeholder="050-0000000"><button type="button" class="same" id="same" hidden>אותו מספר</button></div>
+  </div>
+</section>
+
+<section class="ch" data-t="המסר">
+  <header data-n="02"><h2>מה חשוב שידעו על <span data-biz>העסק</span></h2></header>
+  <fieldset class="f" data-q="הכי חשוב שידעו" data-list><legend>2-3 דברים שהכי חשוב לכם שידעו</legend>
+    <div class="stack"><input id="p1" aria-label="דבר ראשון" placeholder="מה לקוחות תמיד אומרים עליכם?"><input id="p2" aria-label="דבר שני" placeholder="במה אתם שונים?"><input id="p3" aria-label="דבר שלישי" placeholder="ועוד משהו, אם יש"></div></fieldset>
+  <fieldset class="f" data-q="השירותים העיקריים" data-rows="svc" data-max="6"><legend>השירותים העיקריים</legend><small>עד 6. מחיר רק אם מתאים לכם.</small>
+    <div class="rows"></div><button type="button" class="more"><svg class="i"><use href="#plus"/></svg>עוד שירות</button>
+    <template><div class="row svc"><input aria-label="שירות" placeholder="שירות"><input aria-label="מחיר" placeholder="מחיר"></div></template></fieldset>
+  <fieldset class="f" data-q="הפעולה הכי חשובה"><legend>מה הכי חשוב שהלקוח יעשה אחרי שהוא נכנס לכרטיס?</legend>
+    <div class="pick" data-name="act">
+      <label><input type="radio" name="act" value="להתקשר"><svg class="i"><use href="#v"/></svg>להתקשר</label>
+      <label><input type="radio" name="act" value="לשלוח וואטסאפ"><svg class="i"><use href="#v"/></svg>לשלוח וואטסאפ</label>
+      <label><input type="radio" name="act" value="לקבוע תור"><svg class="i"><use href="#v"/></svg>לקבוע תור</label>
+      <label><input type="radio" name="act" value="לנווט אלינו"><svg class="i"><use href="#v"/></svg>לנווט אלינו</label>
+      <label><input type="radio" name="act" value="לראות עבודות"><svg class="i"><use href="#v"/></svg>לראות עבודות</label>
+      <label><input type="radio" name="act" value="משהו אחר" data-other="act2"><svg class="i"><use href="#v"/></svg>משהו אחר</label>
+    </div><input id="act2" aria-label="מה הפעולה?" placeholder="מה, למשל?" hidden></fieldset>
+</section>
+
+<section class="ch" data-t="האתר">
+  <header data-n="03"><h2>יש לכם אתר?</h2></header>
+  <div class="f" data-q="קישור לאתר"><label for="url">קישור לאתר שלכם</label><input id="url" type="url" dir="ltr" inputmode="url" autocapitalize="none" spellcheck="false" placeholder="www.example.co.il"></div>
+  <p class="tip">אנחנו נבנה את סגנון עיצוב הכרטיס עם קווים דומים לסגנון האתר.</p>
+</section>
+
+<section class="ch" data-t="איפה ומתי">
+  <header data-n="04"><h2>איפה ומתי</h2></header>
+  <div class="two">
+  <div class="f" data-q="כתובת"><label for="ad">כתובת</label><input id="ad" autocomplete="street-address"></div>
+  <div class="f" data-q="אזור שירות"><label for="ar">אזור שירות</label><input id="ar" placeholder="למשל: כל השרון"></div>
+  </div>
+  <div class="f" data-q="שעות פתיחה"><label for="hr">שעות פתיחה</label><textarea id="hr" placeholder="א׳-ה׳ 9:00-18:00&#10;שישי 9:00-13:00"></textarea></div>
+</section>
+
+<section class="ch" data-t="רשתות וקישורים">
+  <header data-n="05"><h2>איפה עוד מוצאים אתכם</h2></header>
+  <div class="two">
+  <div class="f" data-q="אינסטגרם"><label for="ig">אינסטגרם</label><input id="ig" type="url" dir="ltr" inputmode="url" autocapitalize="none" spellcheck="false"></div>
+  <div class="f" data-q="פייסבוק"><label for="fb">פייסבוק</label><input id="fb" type="url" dir="ltr" inputmode="url" autocapitalize="none" spellcheck="false"></div>
+  <div class="f" data-q="לינקדאין"><label for="li">לינקדאין</label><input id="li" type="url" dir="ltr" inputmode="url" autocapitalize="none" spellcheck="false"></div>
+  <div class="f" data-q="מייל"><label for="em">מייל</label><input id="em" type="email" dir="ltr" autocomplete="email" autocapitalize="none" spellcheck="false"></div>
+  </div>
+  <div class="f" data-q="קישור לקביעת תור"><label for="bk">קישור לקביעת תור</label><input id="bk" type="url" dir="ltr" inputmode="url" autocapitalize="none" spellcheck="false"></div>
+</section>
+
+<section class="ch" data-t="מה לקוחות אומרים">
+  <header data-n="06"><h2>מה לקוחות אומרים</h2></header>
+  <div class="f" data-q="ביקורות בגוגל"><label for="gr">ביקורות בגוגל</label><textarea id="gr" class="big" placeholder="מדביקים כאן ביקורות שאהבתם, או קישור לעמוד הביקורות"></textarea></div>
+  <fieldset class="f" data-q="המלצות" data-rows="rec" data-max="3"><legend>המלצות</legend><small>של לקוחות שהסכימו לפרסום.</small>
+    <div class="rows"></div><button type="button" class="more"><svg class="i"><use href="#plus"/></svg>עוד המלצה</button>
+    <template><div class="row rec"><textarea class="big" aria-label="ההמלצה" placeholder="מה הלקוח כתב או אמר"></textarea><input aria-label="שם הלקוח" placeholder="שם הלקוח"></div></template></fieldset>
+</section>
+
+<section class="ch" data-t="תמונות">
+  <header data-n="07"><h2>מה תשלחו בנוסף</h2><p>סמנו כאן מה עוד יש לכם למצוא, לארגן ולשלוח לי בוואטסאפ.</p></header>
+  <div class="send" data-send>
+    <label data-q="צילומי עבודות"><input type="checkbox" id="s-work"><i><svg class="i"><use href="#v"/></svg></i><span><b>צילומים של העבודות הכי יפות</b><small>5-8 תמונות</small></span></label>
+    <label data-q="תמונות של המקום או הצוות"><input type="checkbox" id="s-place"><i><svg class="i"><use href="#v"/></svg></i><span><b>המקום, הצוות או אתם בעבודה</b><small>2-3 תמונות</small></span></label>
+    <label data-q="לוגו"><input type="checkbox" id="s-logo"><i><svg class="i"><use href="#v"/></svg></i><span><b>הלוגו שלכם</b></span></label>
+    <label data-q="צילומי מסך של אתרים שאהבתי"><input type="checkbox" id="s-refs"><i><svg class="i"><use href="#v"/></svg></i><span><b>צילומי מסך של אתרים שאהבתם</b><small>2-3 צילומים</small></span></label>
+  </div>
+  <p class="tip">בוואטסאפ כדאי לשלוח תמונות כ״קובץ מצורף״, כדי שהאיכות תישמר במלואה.</p>
+  <details><summary>אין לכם עבודות שמצטלמות?</summary>
+    <div class="f" style="margin-top:8px" data-q="תוצאות שהושגו ללקוחות"><label for="wins">2-3 תוצאות שהשגתם ללקוחות</label><textarea id="wins" class="big"></textarea></div></details>
+</section>
+</div>
+
+<style>
+.look{display:none}
+@media(min-width:980px){.look{display:block;position:sticky;top:24px;padding-top:22px}}
+.mock{border:1px solid var(--border-soft);border-radius:18px;background:var(--cream-soft);box-shadow:var(--sh-md),var(--sh-lg);overflow:hidden}
+.look .mock{transform:perspective(1200px) rotateY(-3deg) rotateX(2deg);transition:transform .5s}
+.look .mock:hover{transform:perspective(1200px)}
+.dots{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--border-soft);direction:ltr}
+.dots i{width:11px;height:11px;border-radius:50%;background:#e06c5a}.dots i:nth-child(2){background:#e8b657}.dots i:nth-child(3){background:#6ca87a}
+.card{position:relative;height:min(560px,calc(100vh - 210px));min-height:330px;overflow-y:auto;padding:22px 20px;overscroll-behavior:contain;scrollbar-width:thin;font-size:15px;line-height:1.5}
+.cap{margin-top:16px;text-align:center;color:var(--note);font-size:15px}
+/* "נוסף עכשיו" from the motion dictionary: the card makes room first, and only then the detail lands. */
+.slot{display:grid;grid-template-rows:1fr;transition:grid-template-rows .36s cubic-bezier(.4,0,.2,1)}
+.slot>div{position:relative;min-height:0}
+.slot.shut{grid-template-rows:0fr}
+.slot.shut>div{overflow:hidden;opacity:0}
+.slot.fresh>div>*{animation:land 1.5s .32s cubic-bezier(.2,.9,.3,1) both}
+.slot.fresh>div::before{content:"";position:absolute;inset:0 0 12px;border:2px dashed var(--forest-light);border-radius:10px;opacity:0;animation:gap .55s}
+@keyframes gap{15%,60%{opacity:1}100%{opacity:0}}
+@keyframes land{0%{opacity:0;transform:translateY(-22px) scale(1.06);background-color:var(--green-bg)}16%{opacity:1;transform:none}22%{transform:scale(.98)}28%{transform:none}55%{background-color:var(--green-bg)}}
+.b{margin-bottom:12px;border-radius:10px;overflow-wrap:anywhere}
+.b.ghost{padding:12px;border:1.5px dashed var(--edge);color:var(--note);text-align:center}
+.b.name{font:700 30px/1.15 var(--serif);text-align:center;color:var(--forest-deep)}
+.b.ghost.name{font-size:22px;padding-block:18px}
+.b.what{text-align:center;font-size:16px;color:var(--ink-soft)}
+.b.act{padding:12px;border-radius:99px;background:var(--forest-deep);color:var(--cream);text-align:center;font-weight:500}
+.b.ghost.act{background:none;color:var(--note);font-weight:400}
+.b.pt{display:flex;gap:8px;font-weight:500}.b.pt svg{width:17px;margin-top:2px;color:var(--mustard)}
+.b.sv{display:flex;justify-content:space-between;gap:12px;padding:9px 12px;border:1px solid var(--border-soft);background:#fff}.b.sv span+span{color:var(--forest);font-weight:500;white-space:nowrap}
+.b.pics{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.b.pics i{aspect-ratio:1;border-radius:8px;background:linear-gradient(150deg,#e2dcc9,#c9d4c2)}.b.pics i:nth-child(2){background:linear-gradient(150deg,#ecd9ae,#dcc07f)}.b.pics i:nth-child(3){background:linear-gradient(150deg,#b9cdbf,#8fae9b)}
+.b.pics.wide{grid-template-columns:1fr}.b.pics.wide i{aspect-ratio:2.4;background:linear-gradient(150deg,#d9dfcf,#a9c0af)}
+.b.pics span{grid-column:1/-1;font-size:14px;color:var(--note)}
+.b.say{padding:12px 14px;background:#fff;border:1px solid var(--border-soft);font:400 17px/1.45 var(--serif)}.b.say small{display:block;font:500 14px/1.5 Heebo,sans-serif;color:var(--note)}
+.b.ln{display:inline-block;margin-inline-end:6px;padding:6px 14px;border-radius:99px;background:var(--green-bg);color:var(--forest);font-size:14px;font-weight:500}
+.b.info{display:flex;gap:10px;color:var(--ink-soft)}.b.info b{flex:none;font-weight:500;color:var(--note)}
+</style>
+<aside class="look" id="look" aria-label="הצצה לכרטיס">
+  <div id="sketch"><div class="mock"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="card" id="card" tabindex="0" role="region" aria-label="סקיצה של תוכן הכרטיס"></div></div>
+  <p class="cap">סקיצה של התוכן בלבד.<br>העיצוב עצמו ייתפר לעסק שלכם.</p></div>
+</aside>
+
+<style>
+.final{position:relative;overflow:hidden;margin-top:26px;padding:56px 24px 48px;border-radius:32px;background:var(--forest-deep);color:var(--cream);text-align:center}
+.final::before{content:"";position:absolute;top:-30%;right:-20%;width:480px;height:480px;background:radial-gradient(circle,var(--mustard) 0,transparent 60%);opacity:.22;pointer-events:none}
+.final>*{position:relative}
+.final h2{font-size:clamp(36px,9.6vw,54px);letter-spacing:-.02em;overflow-wrap:anywhere}
+.final em{color:var(--cream)}.final em::after{opacity:.6}
+.final>p{margin:14px auto 28px;max-width:27em;font-size:18px;color:#dfe3d6}
+.final .go{width:min(100%,420px);min-height:66px;background:var(--mustard);color:var(--forest-deep);font-size:19px;font-weight:700;line-height:1.3;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.final .go:hover{background:var(--mustard-soft)}
+.final .go.ok{background:var(--green-bg)}
+.final :focus-visible{outline-color:var(--mustard-soft)}
+#said{min-height:1.6em;margin-top:14px;color:var(--mustard-soft)}
+.next{max-width:460px;margin:12px auto 0;padding:22px 24px;border:1px solid #3c5a49;border-radius:20px;background:#1b3c2d;text-align:start;animation:up .5s ease-out}
+@keyframes up{from{opacity:0;transform:translateY(16px)}}
+.next h3{font-size:22px;margin-bottom:12px}
+.next li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding-block:7px}
+.next li>i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--mustard);color:var(--forest-deep);font:700 15px/1 var(--serif)}
+.next ul{margin-top:2px;color:#dfe3d6;font-size:16px}
+.next ul li{display:block;padding:1px 0}
+.next .pill{width:100%;margin-top:14px;background:var(--cream);color:var(--forest-deep);text-decoration:none}
+.peekin{max-width:460px;margin:26px auto 0;text-align:start}
+.peekin summary{padding:10px;text-align:center;color:#dfe3d6;cursor:pointer;text-decoration:underline;text-underline-offset:5px}
+.peekin textarea{max-height:320px;border-color:#3c5a49;background:#0f261c;color:var(--cream);font-size:16px}
+.wipe{margin-top:18px;padding:10px 16px;border:0;background:none;color:#b9c4b8;font-size:15px}
+.wipe.sure{color:var(--mustard-soft);font-weight:500}
+</style>
+<section class="final" id="final">
+  <h2><span data-biz="1">זהו,</span> <em>סיימנו.</em></h2>
+  <p>הטופס יועתק יחד עם התשובות שלכם. נשאר רק להדביק לי אותו בוואטסאפ.</p>
+  <button type="submit" class="pill go" id="go"><svg class="i"><use href="#copy"/></svg><span>לחצו כאן להעתקת הטופס המלא</span></button>
+  <p id="said" role="status"></p>
+  <div class="next" id="next" hidden>
+    <h3>ועכשיו לוואטסאפ</h3>
+    <ol><li><i>1</i><div>פותחים את השיחה שלנו, לוחצים לחיצה ארוכה בשורת ההודעה, ואז ״הדבקה״.<a class="pill" id="open" hidden>פתיחת וואטסאפ</a></div></li>
+    <li id="files" hidden><i>2</i><div>שולחים גם, כ״קובץ מצורף״:<ul></ul></div></li></ol>
+  </div>
+  <details class="peekin" id="peekin"><summary>הצצה למה שיועתק</summary><textarea id="out" readonly aria-label="הטקסט שיועתק"></textarea></details>
+  <button type="button" class="wipe" id="wipe">ניקוי הטופס והתחלה מחדש</button>
+</section>
+</form>
+
+<style>
+.peek{position:fixed;inset:auto 12px 12px;z-index:5;display:flex;align-items:center;gap:14px;width:auto;padding:10px 18px 10px 14px;border:1px solid var(--border);border-radius:20px;background:var(--paper);box-shadow:var(--sh-lg);text-align:start;line-height:1.3;transition:transform .35s ease,opacity .25s}
+.peek.off{transform:translateY(130%);opacity:0;pointer-events:none}
+.peek b{display:block;font-family:var(--serif);font-size:18px}
+.peek small{color:var(--note);font-size:15px}
+.peek>u{margin-inline-start:auto;color:var(--forest);font-weight:500;text-underline-offset:4px}
+.tiny{display:grid;align-content:start;gap:4px;flex:none;width:36px;height:48px;padding:7px 6px;border:1.5px solid var(--forest-deep);border-radius:8px;background:#fff;transform:rotate(-5deg)}
+.tiny i{height:4px;border-radius:2px;background:var(--border-soft);transition:background .3s}
+.tiny i:nth-child(2){margin-inline:4px}
+.tiny i.on{background:var(--forest)}.tiny i.on:nth-child(3){background:var(--mustard)}
+.peek.bump .tiny{animation:bump .5s cubic-bezier(.2,.9,.3,1)}
+@keyframes bump{35%{transform:rotate(4deg) scale(1.16)}}
+@media(min-width:980px){.peek{display:none}}
+/* bottom sheet, from the motion gallery */
+dialog{width:100%;max-width:560px;margin:auto auto 0;padding:10px 18px 20px;border:0;border-radius:26px 26px 0 0;background:var(--cream);color:inherit;transform:translateY(100%);transition:transform .38s cubic-bezier(.2,.8,.2,1),overlay .38s allow-discrete,display .38s allow-discrete}
+dialog[open]{transform:none}
+@starting-style{dialog[open]{transform:translateY(100%)}}
+dialog::backdrop{background:rgba(22,33,27,.5)}
+dialog .bar{display:flex;align-items:center;justify-content:space-between;padding:4px 4px 12px}
+dialog h2{font-size:24px}
+dialog .bar button{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--border);border-radius:50%;background:var(--paper)}
+dialog .card{height:min(58vh,560px)}
+</style>
+<button type="button" class="peek" id="peek" aria-haspopup="dialog"><span class="tiny" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span><b>הכרטיס שלכם</b><small id="count">מתמלא תוך כדי כתיבה</small></span><u>הצצה</u></button>
+<dialog id="sheet" aria-labelledby="sheet-t"><div class="bar"><h2 id="sheet-t">ככה הוא מתמלא</h2><button type="button" id="shut" aria-label="סגירה"><svg class="i"><use href="#x"/></svg></button></div><div id="sheet-in"></div></dialog>
+
+<script>
+{
+/* Your WhatsApp number, digits only with 972, for example '972501234567'. Leave it empty to hide the "open WhatsApp" button. */
+const WHATSAPP='972543978620';
+
+const KEY='card-form-v1';
+const $=i=>document.getElementById(i),all=(s,r=document)=>[...r.querySelectorAll(s)];
+const form=$('form'),val=i=>$(i).value.trim();
+const picked=n=>form.querySelector(`[name="${n}"]:checked`)?.value||'';
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+const icon=id=>{const s=document.createElementNS('http://www.w3.org/2000/svg','svg'),u=document.createElementNS('http://www.w3.org/2000/svg','use');s.setAttribute('class','i');u.setAttribute('href','#'+id);s.append(u);return s};
+
+/* rows that can be added: services and recommendations */
+const addRow=(set,values=[])=>{
+  const rows=set.querySelector('.rows');
+  rows.append(set.querySelector('template').content.cloneNode(true));
+  const row=rows.lastElementChild;
+  all('input,textarea',row).forEach((f,i)=>{f.value=values[i]||''});
+  set.querySelector('.more').hidden=rows.children.length>=+set.dataset.max;
+  return row;
+};
+const rowValues=set=>all('.row',set).map(r=>all('input,textarea',r).map(f=>f.value.trim())).filter(v=>v.some(Boolean));
+const sets=all('[data-rows]');
+sets.forEach(s=>s.querySelector('.more').addEventListener('click',()=>{addRow(s).querySelector('input,textarea').focus();save()}));
+
+/* what each question answered: reads the page itself, so a question added in the HTML is copied too */
+const answer=q=>{
+  if(q.dataset.rows)return rowValues(q).map(v=>v.filter(Boolean).join(q.dataset.rows==='rec'?' / ':' - '));
+  const radio=q.querySelector('[type=radio]');
+  if(radio){const r=q.querySelector(':checked');if(!r)return[];return[r.dataset.other&&val(r.dataset.other)||r.value]}
+  const texts=all('input,textarea',q).map(f=>f.value.trim()).filter(Boolean);
+  return texts;
+};
+const collect=()=>{
+  const parts=[],skipped=[];let n=0;const files=[];
+  all('.ch').forEach(ch=>{
+    const lines=[];
+    all('.f[data-q]',ch).forEach(q=>{
+      const a=answer(q);
+      if(!a.length){if(!q.closest('details'))skipped.push(q.dataset.q);return}
+      n++;
+      const many=a.length>1||q.dataset.rows||q.matches('[data-list]');
+      lines.push(many?`${q.dataset.q}:\n${a.map(x=>'• '+x).join('\n')}`:a[0].includes('\n')?`${q.dataset.q}:\n${a[0]}`:`${q.dataset.q}: ${a[0]}`);
+    });
+    all('[data-send] label',ch).forEach(l=>{if(l.querySelector(':checked')){files.push(l.dataset.q);n++}else skipped.push(l.dataset.q)});
+    if(ch.querySelector('[data-send]')&&files.length)lines.unshift('אשלח כאן בוואטסאפ:\n'+files.map(x=>'• '+x).join('\n'));
+    if(lines.length)parts.push(`*${ch.dataset.t}*\n${lines.join('\n')}`);
+  });
+  return{n,files,text:['*פרטים לכרטיס ביקור דיגיטלי*',...parts,skipped.length?`*דילגתי על*\n${skipped.join(', ')}`:''].filter(Boolean).join('\n\n')};
+};
+
+/* the sketch */
+const card=$('card'),slots=new Map();
+const blocks=()=>{
+  const b=[],add=(key,cls,...kids)=>b.push({key,cls,kids});
+  val('name')?add('name','name',val('name')):add('g-name','ghost name','כאן יופיע שם העסק');
+  val('what')?add('what','what',val('what')):add('g-what','ghost what','וכאן משפט אחד עליו');
+  const label={'להתקשר':'חייגו אלינו','לשלוח וואטסאפ':'דברו איתנו בוואטסאפ','לקבוע תור':'קביעת תור','לנווט אלינו':'ניווט אלינו','לראות עבודות':'לצפייה בעבודות'};
+  const act=picked('act');
+  act?add('act','act',label[act]||val('act2')||'הכפתור שלכם'):add('g-act','ghost act','הכפתור הכי חשוב');
+  ['p1','p2','p3'].forEach(p=>val(p)&&add(p,'pt',icon('v'),el('span','',val(p))));
+  rowValues(sets[0]).forEach((v,i)=>add('sv'+i,'sv',el('span','',v[0]||'שירות'),el('span','',v[1]||'')));
+  if($('s-work').checked)add('work','pics',el('i'),el('i'),el('i'),el('span','','כאן ייכנסו צילומי העבודות'));
+  if($('s-place').checked)add('place','pics wide',el('i'),el('span','','וכאן המקום והאנשים'));
+  rowValues(sets[1]).forEach((v,i)=>add('say'+i,'say',v[0]||'…',el('small','',v[1]||'')));
+  const gr=val('gr'),link=/^(https?:|www\.)\S+$/.test(gr);
+  if(gr&&!link)add('gr-text','say',gr.length>130?gr.slice(0,130)+'…':gr,el('small','','מתוך גוגל'));
+  [['url','האתר'],['ig','אינסטגרם'],['fb','פייסבוק'],['li','לינקדאין'],['gr','ביקורות בגוגל'],['bk','קביעת תור'],['em','מייל']].forEach(([i,t])=>val(i)&&(i!=='gr'||link)&&add(i,'ln',t));
+  [['tel','טלפון'],['wa','וואטסאפ'],['ad','כתובת'],['ar','אזור שירות'],['hr','שעות']].forEach(([i,t])=>val(i)&&add(i,'info',el('b','',t),el('span','',val(i))));
+  return b;
+};
+let ready=false;
+const draw=()=>{
+  const list=blocks(),keys=new Set(list.map(b=>b.key));let last=null,fresh=null;
+  for(const [k,s] of slots)if(!keys.has(k)){s.remove();slots.delete(k)}
+  for(const b of list){
+    let s=slots.get(b.key);const isNew=!s;
+    if(isNew){s=el('div','slot');s.append(el('div'));slots.set(b.key,s)}
+    const box=s.firstChild.firstChild||s.firstChild.appendChild(el('div'));
+    box.className='b '+b.cls;box.replaceChildren(...b.kids);
+    const after=last?last.nextSibling:card.firstChild;
+    if(after!==s)card.insertBefore(s,after);
+    if(isNew&&ready&&!b.key.startsWith('g-')){s.classList.add('shut');void s.offsetWidth;s.classList.remove('shut');s.classList.add('fresh');fresh=s;setTimeout(()=>s.classList.remove('fresh'),2000)}
+    last=s;
+  }
+  if(fresh&&card.clientHeight)setTimeout(()=>{const y=fresh.offsetTop,h=card.clientHeight;if(y<card.scrollTop||y+fresh.offsetHeight>card.scrollTop+h-20)card.scrollTo({top:Math.max(0,y-h/2),behavior:'smooth'})},380);
+};
+
+/* keep a draft in this browser only */
+const save=()=>{
+  const d={v:{},r:{},c:{},rows:sets.map(s=>all('.row',s).map(r=>all('input,textarea',r).map(f=>f.value)))};
+  all('input[id]:not([type=checkbox]),textarea[id]:not([readonly])',form).forEach(f=>{if(f.value)d.v[f.id]=f.value});
+  if(picked('act'))d.r.act=picked('act');
+  all('[type=checkbox]',form).forEach(c=>{if(c.checked)d.c[c.id]=1});
+  try{localStorage.setItem(KEY,JSON.stringify(d))}catch{}
+};
+const load=()=>{
+  let d=null;try{d=JSON.parse(localStorage.getItem(KEY))}catch{}
+  if(d){
+    for(const i in d.v)if($(i))$(i).value=d.v[i];
+    for(const n in d.r)all(`[name="${n}"]`,form).forEach(r=>{r.checked=r.value===d.r[n]});
+    for(const i in d.c)if($(i))$(i).checked=true;
+  }
+  sets.forEach((s,i)=>{const rows=d?.rows?.[i]?.length?d.rows[i]:i?[[]]:[[],[]];rows.forEach(v=>addRow(s,v))});
+};
+
+let was=0;
+const refresh=()=>{
+  const name=val('name');
+  all('[data-biz]').forEach(s=>{s.textContent=s.dataset.biz?(name?name+',':'זהו,'):(name||'העסק')});
+  $('act2').hidden=picked('act')!=='משהו אחר';
+  $('same').hidden=!val('tel')||val('wa')===val('tel');
+  const c=collect();
+  $('out').value=c.text;
+  $('count').textContent=c.n===0?'מתמלא תוך כדי כתיבה':c.n===1?'פרט אחד כבר בפנים':c.n+' פרטים כבר בפנים';
+  all('.tiny i').forEach((i,k)=>i.classList.toggle('on',c.n>k*3));
+  if(ready&&c.n>was){const p=$('peek');p.classList.remove('bump');void p.offsetWidth;p.classList.add('bump')}
+  was=c.n;draw();return c;
+};
+form.addEventListener('input',()=>{refresh();save()});
+/* Enter goes to the next field, and only the button copies */
+form.addEventListener('keydown',e=>{
+  if(e.key!=='Enter'||e.isComposing||!e.target.matches('input'))return;
+  e.preventDefault();
+  const f=all('input:not([type=radio],[type=checkbox]),textarea:not([readonly])',form).filter(x=>x.offsetParent);
+  f[f.indexOf(e.target)+1]?.focus();
+});
+
+/* a second tap on a chosen answer clears it, since every question can be skipped */
+all('[type=radio]',form).forEach(r=>{
+  let on=false;
+  r.parentElement.addEventListener('pointerdown',()=>{on=r.checked});
+  r.addEventListener('keydown',e=>{if(e.key===' ')on=r.checked});
+  r.addEventListener('click',()=>{if(on){r.checked=false;on=false;refresh();save()}});
+});
+$('same').addEventListener('click',()=>{$('wa').value=$('tel').value;refresh();save();$('wa').focus({preventScroll:true})});
+
+/* the sketch lives beside the form on a wide screen, and in a sheet on a phone */
+const wide=matchMedia('(min-width:980px)'),sheet=$('sheet'),place=()=>{(wide.matches?$('look'):$('sheet-in')).append($('sketch'));if(wide.matches&&sheet.open)sheet.close()};
+wide.addEventListener('change',place);place();
+$('peek').addEventListener('click',()=>{sheet.showModal();card.scrollTop=0});
+$('shut').addEventListener('click',()=>sheet.close());
+sheet.addEventListener('click',e=>{if(e.target===sheet)sheet.close()});
+const seen=new IntersectionObserver(([e])=>$('peek').classList.toggle('off',e.isIntersecting));seen.observe($('final'));
+
+/* copy */
+const legacy=t=>{const o=$('out'),d=$('peekin'),was=d.open;d.open=true;o.focus({preventScroll:true});o.select();let ok=false;try{ok=document.execCommand('copy')}catch{}d.open=was;return ok};
+let timer;
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const c=refresh(),go=$('go'),label=go.querySelector('span'),said=$('said');
+  if(!c.n){said.textContent='עוד אין מה להעתיק. אפילו שם העסק מספיק להתחלה.';return}
+  let ok=true;
+  try{await navigator.clipboard.writeText(c.text)}catch{ok=legacy(c.text)}
+  if(!ok){$('peekin').open=true;$('out').focus();$('out').select();said.textContent='הדפדפן חסם את ההעתקה. הטקסט פתוח כאן למטה ומסומן, נשאר ללחוץ ״העתקה״.';return}
+  said.textContent='';go.classList.add('ok');label.textContent='הועתק, עם כל התשובות';go.querySelector('use').setAttribute('href','#v');
+  const ul=$('files').querySelector('ul');ul.replaceChildren(...c.files.map(f=>el('li','',f)));$('files').hidden=!c.files.length;
+  const open=$('open');if(WHATSAPP){open.href='https://wa.me/'+WHATSAPP;open.hidden=false}
+  $('next').hidden=false;$('next').scrollIntoView({block:'nearest',behavior:'smooth'});
+  clearTimeout(timer);timer=setTimeout(()=>{go.classList.remove('ok');label.textContent='העתקה חוזרת';go.querySelector('use').setAttribute('href','#copy')},4000);
+});
+
+let armed;
+$('wipe').addEventListener('click',()=>{
+  const w=$('wipe');
+  if(!w.classList.contains('sure')){w.classList.add('sure');w.textContent='בטוח? לחיצה נוספת מוחקת את כל התשובות';armed=setTimeout(()=>{w.classList.remove('sure');w.textContent='ניקוי הטופס והתחלה מחדש'},4000);return}
+  clearTimeout(armed);try{localStorage.removeItem(KEY)}catch{}
+  form.reset();sets.forEach((s,i)=>{s.querySelector('.rows').replaceChildren();addRow(s);if(!i)addRow(s)});
+  w.classList.remove('sure');w.textContent='ניקוי הטופס והתחלה מחדש';$('next').hidden=true;$('said').textContent='';refresh();scrollTo({top:0,behavior:'smooth'});
+});
+
+load();refresh();ready=true;
+}
+</script>
+</body>
+</html>
